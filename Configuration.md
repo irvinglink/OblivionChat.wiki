@@ -1,5 +1,7 @@
 # Channels.yml
 
+This file is used for create the channels.
+
 ```yml
 Channels:
   Global:
