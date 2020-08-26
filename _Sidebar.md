@@ -1,4 +1,5 @@
-## [Home](https://github.com/irvinglink/OblivionChat/wiki#introduction)
+## Main Page
+* [Introduction](https://github.com/irvinglink/OblivionChat/wiki#introduction)
 
 ##  [Configuration](https://github.com/irvinglink/OblivionChat/wiki/Configuration)
   * [Channels.yml](https://github.com/irvinglink/OblivionChat/wiki/Configuration#channelsyml)
